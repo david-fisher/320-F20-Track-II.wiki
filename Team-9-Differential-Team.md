@@ -1,15 +1,15 @@
-Team Name: Differential Team
+**Team Name:** Differential Team
 
-Alisa Kotliarova: Project Manager
+**Project Manager:** Alisa Kotliarova
 
-Ryan Lee: Team Leader
+**Team Leader:** Ryan Lee
 
-Caleb Marcotte: Secretary
+**Secretary:** Caleb Marcotte
 
-Manav Kulshrestha: Integration Liasion
+**Integration Liasion:** Manav Kulshrestha
 
-Suraj Pathak: Customer Liasion
+**Customer Liasion:** Suraj Pathak
 
-James Ko: Developer
+**Developer:** James Ko
 
-Ben Scott: Developer
+**Developer:** Ben Scott 

@@ -1,4 +1,4 @@
-# Backend Scenario Player
+# Back-End Scenario Player
 
 **Team Name:** Differential Team
 

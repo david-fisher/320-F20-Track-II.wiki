@@ -5,7 +5,7 @@
 
 **Team Leader:** Tim 
 
-**Secretary:** Celia
+**Secretary:** Satwik
 
 **Customer Liaison:** Song
 
@@ -13,6 +13,3 @@
 
 **Integration Liaison:** Dylan 
 
-Satwik
-
-Shiv Ansal
